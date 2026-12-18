@@ -29,5 +29,12 @@
   },
   "devDependencies": {
     "nodemon": "^2.0.21"
+  },
+  "overrides": {
+    "websocket-driver": "^0.8.1",
+    "node-forge": "^1.4.1",
+    "jsdoc": {
+      "markdown-it": "^14.3.2"
+    }
   }
 }
